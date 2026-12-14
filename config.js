@@ -81,6 +81,7 @@ var toReturn = {
 		portalActive: false,
 		mapsUnlocked: false,
 		lastOnline: 0,
+		timeWarpBank: 0, //Seconds of offline catch-up stopped early with Stop Here, kept for a later Resume (AutoTrimps)
 		buyTab: "all",
 		nextQueueId: 0,
 		kongBonusMode: false,

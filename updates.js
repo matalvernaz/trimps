@@ -4465,6 +4465,7 @@ function resetGame(keepPortal, resetting) {
 	var tabForMastery;
 	var u2SpireCellsBest;
 	var timewarpLimit;
+	var timeWarpBank;
 	if (keepPortal){
 		oldUniverse = game.global.universe;
 		if (oldUniverse == 2 && (game.global.world > 25 || game.stats.totalVoidMaps.value > 0)) lastU2Voids = game.stats.totalVoidMaps.value;
@@ -4649,6 +4650,7 @@ function resetGame(keepPortal, resetting) {
 		tabForMastery = game.global.tabForMastery;
 		u2SpireCellsBest = game.global.u2SpireCellsBest;
 		timewarpLimit = game.global.timeWarpLimit;
+		timeWarpBank = game.global.timeWarpBank;
 	}
 	game = null;
 	game = newGame();
@@ -4784,6 +4786,7 @@ function resetGame(keepPortal, resetting) {
 		game.global.tabForMastery = tabForMastery;
 		game.global.u2SpireCellsBest = u2SpireCellsBest;
 		game.global.timeWarpLimit = timewarpLimit;
+		game.global.timeWarpBank = timeWarpBank || 0;
 		if (game.global.universe == 2 && autoBattle.oneTimers.Expanding_Tauntimp.owned) game.global.expandingTauntimp = true;
 		if (microchipLevel){
 			game.buildings.Microchip.owned = microchipLevel;
